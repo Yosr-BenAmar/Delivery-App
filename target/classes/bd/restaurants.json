@@ -1,0 +1,17 @@
+[
+{
+"id": 1,
+"name": "resto1",
+"plats": [
+{ "id": 1, "name": "Pizza Margherita", "prix": 8.5 , "disponible": true},
+{ "id": 2, "name": "Lasagnes", "prix": 10.0,  "disponible": true }]
+},
+{
+"id": 2,
+"name": "resto2",
+"plats": [
+{ "id": 3, "name": "Sushi Saumon", "prix": 12.0, "disponible": true},
+{ "id": 4, "name": "Ramen", "prix": 11.0, "disponible": false }
+]
+}
+]
